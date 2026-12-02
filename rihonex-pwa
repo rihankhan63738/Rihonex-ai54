@@ -1,0 +1,8 @@
+{
+  "name": "rihonex-ai",
+  "compatibility_date": "2026-12-02",
+  "assets": {
+    "directory": "./rihonex-pwa",
+    "binding": "ASSETS"
+  }
+}
